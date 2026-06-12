@@ -1,0 +1,1 @@
+# NewsMind AI Pro package

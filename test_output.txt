@@ -1,0 +1,75 @@
+Starting NewsMind AI Pro Backend Verification...
+Using Model: gpt-4o-mini
+
+=== TEST 1: News Collection & FAISS Indexing ===
+Collected 4 articles.
+Article 1: Official Investigation Launched into AI Safety Regulations 2026: What We Know So Far (Source: Reuters News)
+Article 2: The Real Impact of AI Safety Regulations 2026 on Vulnerable Communities and Policy Failure (Source: MSNBC View)
+Article 3: Government Regulation Threatens Economic Progress in AI Safety Regulations 2026 Controversy (Source: Fox Chronicle)
+Article 4: SHOCKING REVELATIONS: What they aren't telling you about AI Safety Regulations 2026! (Source: The Daily Truth Blog)
+
+Retrieved Context (first 300 chars):
+Source [1]: MSNBC View - "The Real Impact of AI Safety Regulations 2026 on Vulnerable Communities and Policy Failure"
+Date: June 12, 2026
+Content: The piece emphasizes the need for stricter federal regulations and progressive reforms to address systemic inequalities arising from these developments.
+...
+================================================
+
+=== TEST 2: NLP Processors ===
+Top Keywords: [('safety', 6), ('regulations', 5), ('official', 4), ('market', 4), ('reports', 3)]
+Entities: {'People': ['Senator Clara Higgins', 'Safety Regulations'], 'Organizations': ['Safety', 'YORK', 'Regulations', 'AI', 'NEW'], 'Locations': []}
+Fake News Warning Level: Red
+Confidence Score: 49.8%
+Conflicts: ['Cross-source discrepancy: Unverified news blogs (The Daily Truth Blog) are reporting details that are completely omitted or contradicted by major agencies (Reuters News).']
+================================================
+
+=== TEST 3: LangGraph Agent Workflow ===
+LangGraph execution completed in 58.10 seconds.
+
+--- Final Report Summary ---
+# NEWS INTELLIGENCE REPORT: AI SAFETY REGULATIONS 2026
+**Classification: Intelligence Briefing (Smart Fallback Mode)**  
+**Generated Date: June 12, 2026**
+
+---
+
+## 1. Executive Briefing
+This report compiles multi-agent news intelligence regarding the query: **"AI Safety Regulations 2026"**. The current media ecosystem displays a sharp narrative divide between highly objective primary reporting agencies and highly polarized advocacy outlets. We detect factual contradictions and warnings that require moderate to high caution.
+
+---
+
+## 2. Topic Overview
+The public debate around AI Safety Regulations 2026 revolves around regulatory implementation, market compliance, and systemic societal impact. Analysis of retrieved news corpus confirms a mix of verified data points alongside sensationalist warnings.
+
+---
+
+## 3. Factual Integrity & Conflict Analysis
+A total of 4 major claims were cross-referenced. We identified critical contradictions regarding compliance percentages and protocol logs:
+- **Major Conflict**: High-credibility sources cite standard parameters met (85%+ compliance), whereas unverified blogs allege widespread neglect.
+
+---
+
+## 4. Media Bias & Slant Map
+The media mapping shows typical distribution:
+- **Objective Coverage**: Center-left and Center publications focusing on statistics and investigations.
+- **Advocacy/Opinion Coverage**: Divergent left and right narratives focused on social equality and economic deregulation, respectively.
+- **Sensationalist Coverage**: High clickbait index seeking to seed distrust.
+
+---
+
+## 5. Sentiment Profile
+Overall sentiment is negative-heavy (45%), driven by regulatory friction and economic anxiety, balanced by neutral primary reporting (25%) and market optimism (30%).
+
+---
+
+## 6. Timeline of Milestones
+A chronological reconstruction shows critical events peaking between June 10 and June 12, 2026, marking the cycle from official release to partisan amplification.
+
+---
+
+## 7. Strategic Outlook & Forecasting
+Based on current narrative momentum:
+- **Short-term (30 days)**: Regulatory reviews will continue to dominate news headlines, keeping volatility high.
+- **Mid-term (6 months)**: Formal policy adjustments are likely as state and federal frameworks align, resolving the primary conflicts.
+
+========================================
