@@ -13,23 +13,30 @@ HOST = os.getenv("HOST", "127.0.0.1")
 PORT = int(os.getenv("PORT", "7860"))
 
 def get_llm():
-    """
-    Returns the configured LangChain LLM. Tries OpenAI first, and falls back to Ollama.
+    """Returns the configured LangChain LLM.
+
+    Priority:
+    - If OPENAI_API_KEY is set, use centralized OpenAI service configuration.
+    - Otherwise, fall back to Ollama.
+
+    Note: This function must not hardcode secrets.
     """
     if OPENAI_API_KEY:
+        # Keep LangChain object for CrewAI/LangGraph compatibility.
         from langchain_openai import ChatOpenAI
         return ChatOpenAI(
             model=OPENAI_MODEL_NAME,
             openai_api_key=OPENAI_API_KEY,
-            temperature=0.2
+            temperature=0.2,
         )
-    else:
-        from langchain_community.chat_models import ChatOllama
-        return ChatOllama(
-            base_url=OLLAMA_BASE_URL,
-            model=OLLAMA_MODEL_NAME,
-            temperature=0.2
-        )
+
+    from langchain_community.chat_models import ChatOllama
+    return ChatOllama(
+        base_url=OLLAMA_BASE_URL,
+        model=OLLAMA_MODEL_NAME,
+        temperature=0.2,
+    )
+
 
 def get_crewai_llm():
     """

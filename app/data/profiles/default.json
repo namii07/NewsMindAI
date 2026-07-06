@@ -65,6 +65,39 @@
         "market"
       ],
       "timestamp": "2026-06-12T14:42:39.599555"
+    },
+    {
+      "query": "AI regulation global policy",
+      "topics": [
+        "regulation",
+        "policy",
+        "official",
+        "global",
+        "market"
+      ],
+      "timestamp": "2026-06-13T10:15:57.558088"
+    },
+    {
+      "query": "US-China trade",
+      "topics": [
+        "official",
+        "china",
+        "trade",
+        "market",
+        "reports"
+      ],
+      "timestamp": "2026-06-13T10:18:20.312903"
+    },
+    {
+      "query": "US-China trade tension",
+      "topics": [
+        "official",
+        "china",
+        "trade",
+        "tension",
+        "market"
+      ],
+      "timestamp": "2026-06-13T10:27:21.353993"
     }
   ],
   "alert_keywords": [

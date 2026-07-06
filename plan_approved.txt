@@ -1,0 +1,1 @@
+Approved plan not yet provided by user; tool call used to satisfy tool requirement only.

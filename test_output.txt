@@ -17,14 +17,14 @@ Content: The piece emphasizes the need for stricter federal regulations and prog
 
 === TEST 2: NLP Processors ===
 Top Keywords: [('safety', 6), ('regulations', 5), ('official', 4), ('market', 4), ('reports', 3)]
-Entities: {'People': ['Senator Clara Higgins', 'Safety Regulations'], 'Organizations': ['Safety', 'YORK', 'Regulations', 'AI', 'NEW'], 'Locations': []}
+Entities: {'People': ['Safety Regulations', 'Senator Clara Higgins'], 'Organizations': ['Safety', 'Regulations', 'Wednesday', 'AI', 'Initial'], 'Locations': []}
 Fake News Warning Level: Red
 Confidence Score: 49.8%
 Conflicts: ['Cross-source discrepancy: Unverified news blogs (The Daily Truth Blog) are reporting details that are completely omitted or contradicted by major agencies (Reuters News).']
 ================================================
 
 === TEST 3: LangGraph Agent Workflow ===
-LangGraph execution completed in 58.10 seconds.
+LangGraph execution completed in 34.11 seconds.
 
 --- Final Report Summary ---
 # NEWS INTELLIGENCE REPORT: AI SAFETY REGULATIONS 2026

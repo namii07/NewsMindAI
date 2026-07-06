@@ -11,7 +11,8 @@ from PIL import Image
 
 # Phase 1 imports
 from app.core.rag import RAGPipeline
-from app.config import get_llm
+from app.core.ai_service import ai_service
+
 from app.core.processors import get_source_credibility
 from app.ui.theme import CSS_THEME
 from app.ui.theme_p2 import CSS_PHASE2
@@ -134,6 +135,7 @@ def run_full_pipeline(query, use_phase2, progress=gr.Progress()):
 
 
 def handle_chatbot(message, history, state_store):
+
     """Chat assistant with strict no-raw-error policy."""
     from app.core.phase2.error_safe import (
         safe_call,
@@ -155,7 +157,7 @@ def handle_chatbot(message, history, state_store):
         history.append((message, "Additional data required. Please run research first so the assistant has context."))
         return "", history
 
-    llm = get_llm()
+
     prompt = (
         f"You are a News Intelligence Assistant. The user's query context is: '{state_store.get('query', '')}'\n\n"
         f"Retrieved context:\n{context}\n\n"
@@ -163,7 +165,8 @@ def handle_chatbot(message, history, state_store):
         "Answer accurately and concisely based only on the context."
     )
     def _invoke():
-        return llm.invoke(prompt).content
+        return ai_service.chat(prompt)
+
 
     answer = safe_call(
         _invoke,
